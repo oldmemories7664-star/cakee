@@ -1,9 +1,10 @@
 {
+  "projectId": "caje-5f7ce",
+  "appId": "1:34062174817:web:40ff1a8ae47d0038e43820",
   "apiKey": "AIzaSyCK0wyqt3Ogf7WOFzxI6ErtpUuaFY0ijYM",
   "authDomain": "caje-5f7ce.firebaseapp.com",
-  "projectId": "caje-5f7ce",
+  "firestoreDatabaseId": "(default)",
   "storageBucket": "caje-5f7ce.firebasestorage.app",
   "messagingSenderId": "34062174817",
-  "appId": "1:34062174817:web:40ff1a8ae47d0038e43820",
   "measurementId": "G-EE892QZLJ4"
 }
